@@ -1,0 +1,9 @@
+{
+  "name": "Python 学习助手",
+  "model": "gpt-5.5",
+  "tools": [
+    "search",
+    "calculator",
+    "file_reader"
+  ]
+}
